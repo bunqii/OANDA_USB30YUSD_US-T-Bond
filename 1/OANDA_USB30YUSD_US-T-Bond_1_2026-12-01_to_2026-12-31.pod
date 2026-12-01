@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "USB30Y_USD",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_USB30YUSD_US-T-Bond_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_USB30YUSD_US-T-Bond_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 321,
+  "first_candle": {
+    "time": 1796083260,
+    "Time": "2026-12-01T00:01:00.000000000Z",
+    "open": 107.34,
+    "high": 107.371,
+    "low": 107.34,
+    "close": 107.34,
+    "volume": 7
+  },
+  "last_candle": {
+    "time": 1796139960,
+    "Time": "2026-12-01T15:46:00.000000000Z",
+    "open": 106.33,
+    "high": 106.362,
+    "low": 106.33,
+    "close": 106.362,
+    "volume": 2
+  },
+  "csv_file": "OANDA_USB30YUSD_US-T-Bond_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 321,
+  "csv_first_candle": {
+    "time": 1796083260,
+    "Time": "2026-12-01T00:01:00.000000000Z",
+    "open": 107.34,
+    "high": 107.371,
+    "low": 107.34,
+    "close": 107.34,
+    "volume": 7
+  },
+  "csv_last_candle": {
+    "time": 1796139960,
+    "Time": "2026-12-01T15:46:00.000000000Z",
+    "open": 106.33,
+    "high": 106.362,
+    "low": 106.33,
+    "close": 106.362,
+    "volume": 2
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T15:47:56.000000000Z",
+  "generated_at": "2026-12-01T15:47:56.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T15:47:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
